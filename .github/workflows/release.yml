@@ -1,0 +1,25 @@
+# A tag v… makes the release the launcher installs: one zip, always the same name, with the pallet's folder at its root.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - name: Zip
+        run: |
+          set -e
+          test -s Map/Flashcos.FlashcosRP/Flashcos.FlashcosRP.pallet.json
+          b=$(find Map -name '*.bundle' -size +100M | wc -l); test "$b" -eq 1   # the real file, not its LFS pointer
+          (cd Map && zip -1 -r "$RUNNER_TEMP/Flashcos.FlashcosRP_PC.zip" Flashcos.FlashcosRP)
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/Flashcos.FlashcosRP_PC.zip" --repo "$GITHUB_REPOSITORY" --title "Flashcos RP $GITHUB_REF_NAME" --notes "Map du serveur Flashcos RP."

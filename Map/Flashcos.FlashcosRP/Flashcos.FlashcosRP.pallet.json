@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "root": {
+    "ref": "1",
+    "type": "pallet#0"
+  },
+  "objects": {
+    "1": {
+      "barcode": "Flashcos.FlashcosRP",
+      "title": "Flashcos RP",
+      "description": "Map du serveur Flashcos RP pour BONELAB + Fusion.",
+      "unlockable": false,
+      "redacted": false,
+      "author": "Flashcos",
+      "version": "1.0.0",
+      "sdkVersion": "1.2.1",
+      "internal": false,
+      "crates": [
+        {
+          "ref": "2",
+          "type": "crate-level#0"
+        }
+      ],
+      "dataCards": [],
+      "tags": [],
+      "changelogs": [],
+      "isa": {
+        "type": "pallet#0"
+      }
+    },
+    "2": {
+      "barcode": "Flashcos.FlashcosRP.Level.FlashcosRP",
+      "title": "Flashcos RP",
+      "description": "Quartier chaud de Chicago : magasins, motel, banque, musee en travaux, toits, metro aerien et egouts.",
+      "unlockable": false,
+      "redacted": false,
+      "packedAssets": [],
+      "mainAsset": "0016b08a7440a91439bb3e6b91fd3a03",
+      "tags": [],
+      "multiscene": false,
+      "isa": {
+        "type": "crate-level#0"
+      }
+    }
+  }
+}
