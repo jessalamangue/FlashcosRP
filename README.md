@@ -6,7 +6,7 @@ Map RP du serveur Flashcos pour BONELAB (version PC) et Fusion.
 |---|---|
 | Pallet | `Flashcos.FlashcosRP` |
 | Niveau | `Flashcos.FlashcosRP.Level.FlashcosRP` |
-| Triangles | 398 100 dans toute la map |
+| Triangles | 399 889 dans toute la map |
 
 Le fichier à installer est dans **Releases** : `Flashcos.FlashcosRP_PC.zip`.
 
